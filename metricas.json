@@ -1,0 +1,39 @@
+{
+  "accuracy": 0.8167,
+  "cv_media": 0.8175,
+  "linea_base": 0.6073,
+  "registros": 74338,
+  "pct_doctorado": 0.3927,
+  "cv_std": 0.0007,
+  "matriz_confusion": [
+    [
+      8608,
+      422
+    ],
+    [
+      2303,
+      3535
+    ]
+  ],
+  "importancia": {
+    "area_conocimiento": 0.0475,
+    "entidad": 0.05,
+    "institucion": 0.3467,
+    "anio_inicio": 0.3932,
+    "mes_inicio": 0.1626
+  },
+  "reporte": {
+    "Maestría": {
+      "precision": 0.7889,
+      "recall": 0.9533,
+      "f1-score": 0.8633,
+      "support": 9030.0
+    },
+    "Doctorado": {
+      "precision": 0.8934,
+      "recall": 0.6055,
+      "f1-score": 0.7218,
+      "support": 5838.0
+    }
+  }
+}

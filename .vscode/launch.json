@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶ Correr app Streamlit",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app.py"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "🧠 Reentrenar modelo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/entrenar_modelo.py",
+      "args": ["s190_becas_2s_2025.csv"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
